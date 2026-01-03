@@ -1,0 +1,10 @@
+[package]
+name = "bevy_test"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+
+bevy = { version = "0.17", default-features = true, features = [ "dynamic_linking",  ]}
+
+syn = "2.0"
